@@ -1,8 +1,8 @@
 <p align="center">
-  <img src="https://img.shields.io/badge/React-18-61DAFB?logo=react&logoColor=white" alt="React" />
+  <img src="https://img.shields.io/badge/React-19-61DAFB?logo=react&logoColor=white" alt="React" />
   <img src="https://img.shields.io/badge/TypeScript-5-3178C6?logo=typescript&logoColor=white" alt="TypeScript" />
   <img src="https://img.shields.io/badge/Tailwind_CSS-4-06B6D4?logo=tailwindcss&logoColor=white" alt="Tailwind" />
-  <img src="https://img.shields.io/badge/Vite-6-646CFF?logo=vite&logoColor=white" alt="Vite" />
+  <img src="https://img.shields.io/badge/Vite-7-646CFF?logo=vite&logoColor=white" alt="Vite" />
   <img src="https://img.shields.io/badge/License-MIT-green" alt="MIT License" />
 </p>
 
@@ -10,7 +10,7 @@
 
 **Kumpulan komponen UI modern yang siap copas buat mempercepat workflow ente.**
 
-Tarkib UI lahir dari keresahan developer yang sering bikin komponen dasar berulang-ulang. Button lagi, Input lagi, Card lagi. Capek kan? Di sini, ane sediain komponen yang **Accessible**, **Customizable**, dan **Modern** — tinggal copy kodenya, paste di file ente. Gak perlu install npm package berat.
+Tarkib UI lahir dari keresahan developer yang sering bikin komponen dasar berulang-ulang. Button lagi, Input lagi, Card lagi. Capek kan? Di sini, ane sediain komponen yang **Accessible**, **Customizable**, dan **Modern** — tinggal copy kodenya, paste di file ente. Kebanyakan cuma butuh helper kecil di langkah instalasi di bawah.
 
 ---
 
@@ -20,7 +20,7 @@ Tarkib UI lahir dari keresahan developer yang sering bikin komponen dasar berula
 
 ---
 
-## 📦 Daftar Komponen (15 Komponen)
+## 📦 Daftar Komponen (18 Komponen)
 
 | Kategori | Komponen | Deskripsi |
 |----------|----------|-----------|
@@ -39,6 +39,9 @@ Tarkib UI lahir dari keresahan developer yang sering bikin komponen dasar berula
 | | Alert | Kotak pesan 5 varian + icon otomatis |
 | **Navigation** | Tabs | Tab navigasi dengan konten switching |
 | | Accordion | Konten collapsible smooth (single/multiple) |
+| **Animasi** | Scroll Stack | Kartu yang menumpuk waktu di-scroll (butuh `lenis`) |
+| | Animated Beam | Garis cahaya bergerak yang nyambungin dua elemen |
+| | 3D Card | Kartu yang miring ngikutin posisi kursor |
 
 ---
 
@@ -56,6 +59,13 @@ cd nama-project
 ```bash
 npm install tailwindcss @tailwindcss/vite
 npm install clsx tailwind-merge class-variance-authority
+```
+
+Beberapa komponen butuh tambahan:
+
+```bash
+npm install lucide-react   # Accordion, Alert, Dialog
+npm install lenis          # Scroll Stack
 ```
 
 ### 3. Setup Tailwind di `vite.config.ts`
@@ -89,9 +99,9 @@ Pergi ke halaman komponen, klik tab **"Kodingan (Code)"**, dan copy paste ke `sr
 
 ## 🛠️ Tech Stack
 
-- **React 18** + **TypeScript**
+- **React 19** + **TypeScript**
 - **Tailwind CSS v4**
-- **Vite** (build tool)
+- **Vite 7** (build tool)
 - **class-variance-authority** (CVA) — variant management
 - **clsx** + **tailwind-merge** — class merging
 - **Lucide React** — icons
@@ -105,7 +115,7 @@ src/
 ├── components/
 │   ├── common/          # ComponentPreview, Toast
 │   ├── layout/          # Navbar, Sidebar, Layout
-│   └── ui/              # 15 komponen UI
+│   └── ui/              # 18 komponen UI
 ├── hooks/               # Custom hooks (useToast)
 ├── lib/                 # Utils & code strings
 ├── pages/               # Landing, Docs, Component pages
